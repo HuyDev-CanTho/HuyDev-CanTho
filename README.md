@@ -1,47 +1,30 @@
-<div align="center">
+# 👋 Hi there, I'm Le Gia Huy! (IT Student / Aspiring Developer)
 
-# 👋 Xin chào, mình là Lê Gia Huy
-### 🎓 Sinh viên chuyên ngành Công nghệ Thông tin | 🏫 Trường Cao đẳng Tây Đô
-
-[![Email](https://shields.io)](mailto:legiahuy.vex@gmail.com)
-[![Location](https://shields.io)](#)
-
-</div>
+### 🎓 About Me
+- 🏫 Currently majoring in **Information Technology** at **Tay Do College**.
+- 🚀 Deeply focused on developing core programming logic and building a solid foundation in both system languages and Web technologies.
+- 🎯 Current Goal: Sharpening my practical skills, mastering source control tools, and seeking a suitable internship opportunity.
 
 ---
 
-### 🚀 Giới thiệu bản thân
-- 🎓 **Học vấn:** Sinh viên chuyên ngành **Công nghệ Thông tin** tại **Trường Cao đẳng Tây Đô**.
-- 💻 **Định hướng:** Yêu thích lập trình, phát triển ứng dụng và giải quyết các bài toán thực tế bằng công nghệ.
-- 🌱 **Mục tiêu hiện tại:** Rèn luyện tư duy thuật toán, xây dựng dự án cá nhân và tích lũy kinh nghiệm thực chiến.
-- 🤝 **Kết nối:** Luôn sẵn sàng học hỏi, trao đổi kiến thức và hợp tác trong các dự án IT.
-- 📩 **Liên hệ:** **[legiahuy.vex@gmail.com](mailto:legiahuy.vex@gmail.com)**
+### 💻 Tech Stack & Tools
+
+- 📝 **Core Programming Languages:** C | C++ | Python
+- 🌐 **Front-End & Web Development:** HTML5 | CSS3 | JavaScript
+- 🛠️ **Development Tools:** Git | Visual Studio Code
 
 ---
 
-### ⚡ Công nghệ & Công cụ
-<p align="left">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+### 📚 Academic Activities & Personal Projects
+- 🛠️ **C/C++ Projects**: University assignments, optimization algorithms, or console-based data management applications.
+- 🛠️ **Python Projects**: Automation scripts, task handlers, or fundamental logic applications.
+- 🛠️ **Basic Web Projects**: Crafting dynamic Landing Pages and responsive user interfaces using raw HTML, CSS, and vanilla JavaScript.
+- 📖 Currently deep-diving into: **Data Structures & Algorithms, Advanced Git/GitHub, and modern frameworks/libraries.**
 
 ---
 
-### 🔥 Dự án & Hoạt động nổi bật
-- 📌 **Dự án học tập:** Đang cập nhật các bài tập lớn và đồ án chuyên ngành.
-- 🛠️ **Thực hành code:** Luyện tập giải thuật và xây dựng các ứng dụng nhỏ mỗi tuần.
-- 🌟 **Đóng góp:** Tìm hiểu quy trình làm việc nhóm qua Git & GitHub.
+### 📫 Connect with Me
+[Email](mailto:giahuy8075@gmail.com) | [Facebook](https://facebook.com)
 
 ---
-
-### 📈 Thống kê GitHub
-<div align="center">
-  <img height="165em" src="https://vercel.app" />
-  <img height="165em" src="https://vercel.app" />
-</div>
+<p align="center">⭐️ Thank you for visiting my profile! Feel free to hit Follow to connect and learn together! ⭐️</p>
